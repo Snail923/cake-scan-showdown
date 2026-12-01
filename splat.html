@@ -137,7 +137,7 @@
   // GitHub Pages sends big files slowly (about 50 KB/s in Nov 2026 tests), so on the live site the splats come
   // from jsDelivr's mirror of the repo, pinned to a commit that has them. Bump the hash when a .sog changes.
   const ASSETS = location.hostname.endsWith("github.io")
-    ? "https://cdn.jsdelivr.net/gh/Snail923/cake-scan-showdown@a954f828792ad685c347470ac032102203702750/" : "";
+    ? "https://cdn.jsdelivr.net/gh/Snail923/cake-scan-showdown@03d06673519c2b0fd0de50cb73ed4f2fb5bd2c15/" : "";
   // jsDelivr refuses files once a repo version passes its 50 MB limit (403), so check first and fall back to
   // the copy on this site.
   async function splatUrl(file) {
